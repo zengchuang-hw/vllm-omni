@@ -1,0 +1,59 @@
+........................................................................ [ 25%]
+........................................................................ [ 51%]
+........................................................................ [ 77%]
+...............................................................          [100%]
+=============================== warnings summary ===============================
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+
+vllm_omni/version.py:55
+  /experiment/pr-20261211/merge-91421e568/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+   --> vLLM-Omni version 0.34.0+npu
+   --> vLLM version 0.35.0
+  This will likely cause compatibility issues.
+    warn_if_misaligned_vllm_version()
+
+../runtime035/lib/python3.12/site-packages/torch/jit/_script.py:365: 14 warnings
+  /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+tests/diffusion/offloader/test_distributed_layerwise_backend.py::TestMmapWeightLoading::test_allgather_flag_with_group_size_one_uses_rank_local_mmap
+  /experiment/pr-20261211/merge-91421e568/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_adaln_online.py::test_online_checkpoint_adaln_matches_dense_and_drops_weights
+  /experiment/pr-20261211/merge-91421e568/vllm_omni/diffusion/models/minimax_h3/adaln_cache.py:198: UserWarning: mkldnn_matmul failed, switching to BLAS gemm:mkldnn_matmul: mkldnn_matmul bf16 path needs a cpu with bf16 support
+  Exception raised from mkldnn_matmul at /__w/pytorch/pytorch/aten/src/ATen/native/mkldnn/Matmul.cpp:338 (most recent call first):
+  frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0xffff9e75e158 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libc10.so)
+  frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, char const*) + 0x6c (0xffff9e6f9088 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libc10.so)
+  frame #2: at::native::mkldnn_matmul(at::Tensor const&, at::Tensor const&, at::Tensor const&, float, float) + 0x8f0 (0xffffa03814f0 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #3: <unknown function> + 0x1920328 (0xffff9fd50328 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #4: at::native::structured_addmm_out_cpu::impl(at::Tensor const&, at::Tensor const&, at::Tensor const&, c10::Scalar const&, c10::Scalar const&, at::Tensor const&) + 0x174 (0xffff9fd50874 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #5: <unknown function> + 0x281b79c (0xffffa0c4b79c in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #6: at::_ops::addmm::redispatch(c10::DispatchKeySet, at::Tensor const&, at::Tensor const&, at::Tensor const&, c10::Scalar const&, c10::Scalar const&) + 0x9c (0xffff9f76fd9c in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #7: <unknown function> + 0x1360618 (0xffff9f790618 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #8: <unknown function> + 0x136121c (0xffff9f79121c in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #9: at::_ops::addmm::call(at::Tensor const&, at::Tensor const&, at::Tensor const&, c10::Scalar const&, c10::Scalar const&) + 0x1b4 (0xffff9f772744 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #10: at::native::linear(at::Tensor const&, at::Tensor const&, std::optional<at::Tensor> const&) + 0x364 (0xffff9f74c0b4 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #11: <unknown function> + 0x1358410 (0xffff9f788410 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #12: at::_ops::linear::call(at::Tensor const&, at::Tensor const&, std::optional<at::Tensor> const&) + 0x198 (0xffff9f773fc8 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+  frame #13: <unknown function> + 0x5df558 (0xffffa983f558 in /experiment/pr-20261211/runtime035/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+  <omitting python frames>
+  frame #50: <unknown function> + 0x27400 (0xffffae837400 in /lib/aarch64-linux-gnu/libc.so.6)
+  frame #51: __libc_start_main + 0x98 (0xffffae8374d8 in /lib/aarch64-linux-gnu/libc.so.6)
+  frame #52: _start + 0x30 (0xaaaab69e08b0 in ../runtime035/bin/python)
+   (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/LinearAlgebra.cpp:1522.)
+    local_outputs.append((digest, torch.nn.functional.linear(x, weight, bias)))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+279 passed, 4 deselected, 20 warnings in 121.70s (0:02:01)

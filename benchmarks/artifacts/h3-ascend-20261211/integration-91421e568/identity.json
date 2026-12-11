@@ -1,0 +1,10 @@
+{
+  "purpose": "Integration smoke, excluded from performance comparison",
+  "target": "3fac0d0cbff6b12350bbb51a958bef5c993e2d3a",
+  "candidate": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+  "merge_tree": "91421e568af968aed433e91ed047486d24226a9a",
+  "baseline": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+  "archive_sha256": "a7a29116533811ca40b3d58c19d3747ace5d7f971aef915262e5a9fe0a6bfcf7",
+  "source_manifest_sha256": "d8aa682c75dda355c9a41eec8ddd0508a06a0b3f7e082ddabe5725f4b5e86961",
+  "exact_match": true
+}

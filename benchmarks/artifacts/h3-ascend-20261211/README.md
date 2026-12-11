@@ -157,6 +157,12 @@ hooks passed. The exact commands and raw logs are retained with this evidence.
 
 ## Interpretation
 
+After the comparison, upstream advanced to an overlapping H3-Image CUDA change.
+The candidate merges cleanly with target `3fac0d0cbff6` into tree `91421e568af9`.
+That [integration tree](integration-91421e568/README.md) passed 279 CPU and 33 NPU
+tests plus one full resident16 Ref2VA request with exact frozen-oracle parity.
+This smoke request does not enter the performance tables above.
+
 This fixed-input comparison establishes behavior only for the tested workload,
 hardware and dependency versions. Partial RoPE is a fallback optimization: native
 packed Eagle retains priority when available. Residency consumes additional HBM
