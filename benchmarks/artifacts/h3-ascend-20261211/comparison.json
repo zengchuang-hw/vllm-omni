@@ -1,0 +1,98 @@
+[
+  {
+    "arm": "base-03",
+    "first_request_ms": 379290.8765739994,
+    "warmup_count": 2,
+    "measure_count": 3,
+    "samples_ms": [
+      204981.5795099712,
+      202664.37271196628,
+      204482.77858499205
+    ],
+    "median_ms": 204482.77858499205,
+    "max_ms": 204981.5795099712,
+    "exact_match": true,
+    "matches_original_frozen_oracle": true,
+    "stage_medians_seconds": {
+      "MiniMaxH3Pipeline.encode_prompt": 0.966079,
+      "MiniMaxH3Pipeline._encode_local_media": 1.272227,
+      "MiniMaxH3Pipeline.diffuse": 193.957683,
+      "MiniMaxH3Pipeline.audio_vae.decode_latent": 1.062167,
+      "MiniMaxH3Pipeline.forward": 203.345866
+    },
+    "reduction_vs_upstream_percent": 0.0,
+    "reduction_vs_disabled_percent": -0.49983864163292147
+  },
+  {
+    "arm": "head-off-01",
+    "first_request_ms": 370143.6810019659,
+    "warmup_count": 2,
+    "measure_count": 3,
+    "samples_ms": [
+      205297.39154997515,
+      203068.31978197442,
+      203465.77800402883
+    ],
+    "median_ms": 203465.77800402883,
+    "max_ms": 205297.39154997515,
+    "exact_match": true,
+    "matches_original_frozen_oracle": true,
+    "stage_medians_seconds": {
+      "MiniMaxH3Pipeline.encode_prompt": 0.942239,
+      "MiniMaxH3Pipeline._encode_local_media": 1.348844,
+      "MiniMaxH3Pipeline.diffuse": 193.514101,
+      "MiniMaxH3Pipeline.audio_vae.decode_latent": 1.054093,
+      "MiniMaxH3Pipeline.forward": 202.620815
+    },
+    "reduction_vs_upstream_percent": 0.49735268074935224,
+    "reduction_vs_disabled_percent": 0.0
+  },
+  {
+    "arm": "head-layout-01",
+    "first_request_ms": 365067.5447329995,
+    "warmup_count": 2,
+    "measure_count": 3,
+    "samples_ms": [
+      198801.72128300183,
+      199617.52396501834,
+      198406.97965800064
+    ],
+    "median_ms": 198801.72128300183,
+    "max_ms": 199617.52396501834,
+    "exact_match": true,
+    "matches_original_frozen_oracle": true,
+    "stage_medians_seconds": {
+      "MiniMaxH3Pipeline.encode_prompt": 0.935644,
+      "MiniMaxH3Pipeline._encode_local_media": 1.270948,
+      "MiniMaxH3Pipeline.diffuse": 188.685004,
+      "MiniMaxH3Pipeline.audio_vae.decode_latent": 1.062046,
+      "MiniMaxH3Pipeline.forward": 197.884492
+    },
+    "reduction_vs_upstream_percent": 2.7782570939727913,
+    "reduction_vs_disabled_percent": 2.2923052548594502
+  },
+  {
+    "arm": "head-resident16-01",
+    "first_request_ms": 361672.0416970202,
+    "warmup_count": 2,
+    "measure_count": 3,
+    "samples_ms": [
+      193489.08831202425,
+      193097.5068709813,
+      192754.2461680132
+    ],
+    "median_ms": 193097.5068709813,
+    "max_ms": 193489.08831202425,
+    "exact_match": true,
+    "matches_original_frozen_oracle": true,
+    "stage_medians_seconds": {
+      "MiniMaxH3Pipeline.encode_prompt": 1.072734,
+      "MiniMaxH3Pipeline._encode_local_media": 1.376724,
+      "MiniMaxH3Pipeline.diffuse": 182.616455,
+      "MiniMaxH3Pipeline.audio_vae.decode_latent": 1.054032,
+      "MiniMaxH3Pipeline.forward": 192.376536
+    },
+    "reduction_vs_upstream_percent": 5.567838911812572,
+    "reduction_vs_disabled_percent": 5.095830480564755
+  }
+]

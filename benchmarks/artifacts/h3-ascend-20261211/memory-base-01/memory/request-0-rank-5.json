@@ -1,0 +1,19 @@
+{
+  "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+  "arm": "memory-base-01",
+  "rank": 5,
+  "device": 5,
+  "request_index": 0,
+  "phase": "warmup",
+  "method": "execute_model",
+  "start_epoch": 1796969858.058796,
+  "end_epoch": 1796970224.3841066,
+  "before": {
+    "allocated_bytes": 2797651456,
+    "reserved_bytes": 2812280832
+  },
+  "peak_allocated_bytes": 14843449344,
+  "peak_reserved_bytes": 15644753920,
+  "after_allocated_bytes": 3066313728,
+  "after_reserved_bytes": 3170893824
+}

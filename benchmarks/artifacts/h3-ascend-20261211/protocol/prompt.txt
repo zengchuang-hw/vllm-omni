@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> is the speckled beige ceramic teapot shown in <Picture 1>, with its rounded body, curved handle, short spout and fitted lid. <Picture 1> supplies the teapot identity and warm window-lit wooden-table setting.
+
+summary:
+A five-second continuous product shot of <Subject 1> on the wooden table from <Picture 1>. Preserve the ceramic form and glaze while a gentle camera move reveals its texture and a thin wisp of steam rises from the spout.
+
+retention_analysis:
+<Subject 1>: partially_preserved; retain the teapot's shape, speckled glaze, handle, spout and lid throughout, adding subtle steam.
+<Picture 1>: attribute_transfer; retain the warm natural side light and wooden tabletop throughout, adapting the composition to a horizontal frame and adding slow camera motion.
+
+detailed_description:
+[Shot 1] A medium close-up places <Subject 1> near the center of a horizontal frame on the wooden table from <Picture 1>. Soft daylight enters from the left, highlighting the speckled glaze; the background window and foliage remain softly blurred. Over the full five seconds, the camera slowly moves ten centimeters to the right and slightly forward, keeping the teapot sharply focused. A thin, delicate wisp of steam curls upward from its spout. The teapot, lid and table stay still. Quiet room ambience and faint distant outdoor birds accompany the scene. No people, dialogue, captions or cuts.
+
+overall_soundscape:
+Soft indoor room tone with very faint birds outside the window; no speech or abrupt sounds.
+
+non_diegetic_music:
+N/A

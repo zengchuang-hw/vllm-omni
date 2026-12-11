@@ -1,0 +1,658 @@
+[
+  {
+    "arm": "memory-base-01",
+    "rank_count": 8,
+    "warmup_count": 2,
+    "profiled_requests": 1,
+    "peak_allocated_bytes": 14907101696,
+    "peak_reserved_bytes": 15749611520,
+    "per_rank": [
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 0,
+        "device": 0,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.8822784,
+        "end_epoch": 1796970641.8350616,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3172990976
+        },
+        "peak_allocated_bytes": 14907101696,
+        "peak_reserved_bytes": 15749611520,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3172990976
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 1,
+        "device": 1,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.8794863,
+        "end_epoch": 1796970641.6361816,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 2,
+        "device": 2,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.8776639,
+        "end_epoch": 1796970641.6385438,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 3,
+        "device": 3,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.8736854,
+        "end_epoch": 1796970641.6382282,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 4,
+        "device": 4,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.881071,
+        "end_epoch": 1796970641.6405654,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 5,
+        "device": 5,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.875178,
+        "end_epoch": 1796970641.644892,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 6,
+        "device": 6,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.8722267,
+        "end_epoch": 1796970641.6414983,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "b2c19c8e2260868f64244d19975cbbb4c7d9c624",
+        "arm": "memory-base-01",
+        "rank": 7,
+        "device": 7,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796970436.879308,
+        "end_epoch": 1796970641.6529355,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      }
+    ],
+    "exact_match": true,
+    "checkpoint_manifest_sha256": "50cfa4d350f2c25bea430b717465d018fa59123ad4fc7ddb5244b7c731bcd33b"
+  },
+  {
+    "arm": "memory-off-01",
+    "rank_count": 8,
+    "warmup_count": 2,
+    "profiled_requests": 1,
+    "peak_allocated_bytes": 14907101696,
+    "peak_reserved_bytes": 15749611520,
+    "per_rank": [
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 0,
+        "device": 0,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.7828298,
+        "end_epoch": 1796971690.3008075,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3172990976
+        },
+        "peak_allocated_bytes": 14907101696,
+        "peak_reserved_bytes": 15749611520,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3172990976
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 1,
+        "device": 1,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.7927706,
+        "end_epoch": 1796971690.1186502,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 2,
+        "device": 2,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.784149,
+        "end_epoch": 1796971690.1107152,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 3,
+        "device": 3,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.7847476,
+        "end_epoch": 1796971690.1070056,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 4,
+        "device": 4,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.7850668,
+        "end_epoch": 1796971690.1131995,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 5,
+        "device": 5,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.8019145,
+        "end_epoch": 1796971690.1147923,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 6,
+        "device": 6,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.8009815,
+        "end_epoch": 1796971690.1188025,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-off-01",
+        "rank": 7,
+        "device": 7,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796971484.7844388,
+        "end_epoch": 1796971690.1110108,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      }
+    ],
+    "exact_match": true,
+    "checkpoint_manifest_sha256": "50cfa4d350f2c25bea430b717465d018fa59123ad4fc7ddb5244b7c731bcd33b"
+  },
+  {
+    "arm": "memory-layout-01",
+    "rank_count": 8,
+    "warmup_count": 2,
+    "profiled_requests": 1,
+    "peak_allocated_bytes": 14907101696,
+    "peak_reserved_bytes": 15749611520,
+    "per_rank": [
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 0,
+        "device": 0,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.8514004,
+        "end_epoch": 1796972708.9380503,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3172990976
+        },
+        "peak_allocated_bytes": 14907101696,
+        "peak_reserved_bytes": 15749611520,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3172990976
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 1,
+        "device": 1,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.8540337,
+        "end_epoch": 1796972708.723777,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 2,
+        "device": 2,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.8504097,
+        "end_epoch": 1796972708.7191882,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 3,
+        "device": 3,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.8501577,
+        "end_epoch": 1796972708.7175925,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14854459392,
+        "peak_reserved_bytes": 15330181120,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 4,
+        "device": 4,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.8521018,
+        "end_epoch": 1796972708.7257245,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 5,
+        "device": 5,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.8487625,
+        "end_epoch": 1796972708.7236269,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 6,
+        "device": 6,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.852367,
+        "end_epoch": 1796972708.7258961,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-layout-01",
+        "rank": 7,
+        "device": 7,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796972510.850799,
+        "end_epoch": 1796972708.725197,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3170893824
+        },
+        "peak_allocated_bytes": 14843449344,
+        "peak_reserved_bytes": 15644753920,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3170893824
+      }
+    ],
+    "exact_match": true,
+    "checkpoint_manifest_sha256": "50cfa4d350f2c25bea430b717465d018fa59123ad4fc7ddb5244b7c731bcd33b"
+  },
+  {
+    "arm": "memory-resident16-01",
+    "rank_count": 8,
+    "warmup_count": 2,
+    "profiled_requests": 1,
+    "peak_allocated_bytes": 25179156480,
+    "peak_reserved_bytes": 25480396800,
+    "per_rank": [
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 0,
+        "device": 0,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.109354,
+        "end_epoch": 1796973707.4433305,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3156213760
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 1,
+        "device": 1,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.1094208,
+        "end_epoch": 1796973707.2903988,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 2,
+        "device": 2,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.1106327,
+        "end_epoch": 1796973707.2916052,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 3,
+        "device": 3,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.1185734,
+        "end_epoch": 1796973707.2927403,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 4,
+        "device": 4,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.110536,
+        "end_epoch": 1796973707.248547,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 5,
+        "device": 5,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.1084561,
+        "end_epoch": 1796973707.2577186,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 6,
+        "device": 6,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.1112313,
+        "end_epoch": 1796973707.2539072,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25459425280,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      },
+      {
+        "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+        "arm": "memory-resident16-01",
+        "rank": 7,
+        "device": 7,
+        "request_index": 2,
+        "phase": "memory_measurement",
+        "method": "execute_model",
+        "start_epoch": 1796973515.1125712,
+        "end_epoch": 1796973707.259374,
+        "before": {
+          "allocated_bytes": 3066313728,
+          "reserved_bytes": 3154116608
+        },
+        "peak_allocated_bytes": 25179156480,
+        "peak_reserved_bytes": 25480396800,
+        "after_allocated_bytes": 3066313728,
+        "after_reserved_bytes": 3177185280
+      }
+    ],
+    "exact_match": true,
+    "checkpoint_manifest_sha256": "50cfa4d350f2c25bea430b717465d018fa59123ad4fc7ddb5244b7c731bcd33b"
+  }
+]

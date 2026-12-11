@@ -1,0 +1,22 @@
+{
+  "arm": "head-layout-01",
+  "first_request_ms": 365067.5447329995,
+  "warmup_count": 2,
+  "measure_count": 3,
+  "samples_ms": [
+    198801.72128300183,
+    199617.52396501834,
+    198406.97965800064
+  ],
+  "median_ms": 198801.72128300183,
+  "max_ms": 199617.52396501834,
+  "exact_match": true,
+  "matches_original_frozen_oracle": true,
+  "stage_medians_seconds": {
+    "MiniMaxH3Pipeline.encode_prompt": 0.935644,
+    "MiniMaxH3Pipeline._encode_local_media": 1.270948,
+    "MiniMaxH3Pipeline.diffuse": 188.685004,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 1.062046,
+    "MiniMaxH3Pipeline.forward": 197.884492
+  }
+}

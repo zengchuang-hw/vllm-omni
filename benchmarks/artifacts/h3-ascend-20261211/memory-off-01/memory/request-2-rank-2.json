@@ -1,0 +1,19 @@
+{
+  "source_commit": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+  "arm": "memory-off-01",
+  "rank": 2,
+  "device": 2,
+  "request_index": 2,
+  "phase": "memory_measurement",
+  "method": "execute_model",
+  "start_epoch": 1796971484.784149,
+  "end_epoch": 1796971690.1107152,
+  "before": {
+    "allocated_bytes": 3066313728,
+    "reserved_bytes": 3170893824
+  },
+  "peak_allocated_bytes": 14854459392,
+  "peak_reserved_bytes": 15330181120,
+  "after_allocated_bytes": 3066313728,
+  "after_reserved_bytes": 3170893824
+}

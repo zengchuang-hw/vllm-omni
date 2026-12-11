@@ -1,0 +1,12 @@
+{
+  "base-b2c19c8e2": {
+    "archive_sha256": "bffade50edb62c149307cf35fb356e5f501f8a3b5a48c4e860b93e591848ac71",
+    "manifest_sha256": "b9bc852c1f3c905cc5651c3ebbb80e45bbad094e29c94f50fa4b4bcc0f4d3f1b",
+    "manifest_files": 7137
+  },
+  "head-e3ee92c73": {
+    "archive_sha256": "70434832e25cd46a105cf4bcc6d08de5a239470ac5185257f2aa7445cb6dfd81",
+    "manifest_sha256": "cbf8d5aa2c723365fd412b9b9b3557fab8d57e137fe7105194c1040c4b2c7541",
+    "manifest_files": 7144
+  }
+}

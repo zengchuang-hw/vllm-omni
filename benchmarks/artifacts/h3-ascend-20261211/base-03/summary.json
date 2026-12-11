@@ -1,0 +1,22 @@
+{
+  "arm": "base-03",
+  "first_request_ms": 379290.8765739994,
+  "warmup_count": 2,
+  "measure_count": 3,
+  "samples_ms": [
+    204981.5795099712,
+    202664.37271196628,
+    204482.77858499205
+  ],
+  "median_ms": 204482.77858499205,
+  "max_ms": 204981.5795099712,
+  "exact_match": true,
+  "matches_original_frozen_oracle": true,
+  "stage_medians_seconds": {
+    "MiniMaxH3Pipeline.encode_prompt": 0.966079,
+    "MiniMaxH3Pipeline._encode_local_media": 1.272227,
+    "MiniMaxH3Pipeline.diffuse": 193.957683,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 1.062167,
+    "MiniMaxH3Pipeline.forward": 203.345866
+  }
+}
