@@ -1,0 +1,10 @@
+{
+  "purpose": "P1 review-fix validation; excluded from performance statistics",
+  "target": "3fac0d0cbff6b12350bbb51a958bef5c993e2d3a",
+  "candidate": "2730b2fc42a3b9698ec2688bc28aafbfec98e552",
+  "reviewed_head": "e3ee92c7399306a44b6dd53bd6b41eb9812b80dd",
+  "merge_tree": "2528b28c04664e4b03987cdd37d1a737c1f7efa5",
+  "archive_sha256": "ce58a310c5290114016e0fde507610bae5b7d9630a309bb92e3c8479516caaf7",
+  "source_manifest_sha256": "0306371b4344bc02b317546c2fc44e2cbd447def5da7b427366e882dd30f73df",
+  "exact_match": true
+}
