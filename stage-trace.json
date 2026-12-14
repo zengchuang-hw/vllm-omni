@@ -1,0 +1,54 @@
+[
+  {
+    "label": "before",
+    "revision": "9ca49bcf22d7b9c77691ce817d5e1f4d26177338",
+    "pytest_exit_code": 1,
+    "events": [
+      "13:07:29 [StageEngineCoreClient] stage-0 [rep-0] EngineCore running",
+      "13:08:05 [StageEngineCoreClient] stage-1 [rep-0] EngineCore running",
+      "13:08:05 [Omni] Initialized with 2 stages for model zai-org/GLM-TTS",
+      "13:08:15 GLM-TTS processor prompt: prompt_text_tokens=22 text_tokens=10 prompt_speech_tokens=137 input_tokens_before_audio=33 expected_prefill_tokens=170",
+      "Processed prompts 1/1",
+      "sync 484800 samples af93375d6a6b2cb576d9f168ae4441ac37c7d64d3931c8a2218ad53a7a3b4712",
+      "13:08:55 [Omni] Shutting down",
+      "13:08:59 [StagePool] Stage 0 replica 0 shut down",
+      "13:09:03 [StagePool] Stage 1 replica 0 shut down",
+      "13:09:08 [Omni] Initializing with model zai-org/GLM-TTS",
+      "13:09:46 [StageEngineCoreClient] stage-0 [rep-0] EngineCore running",
+      "13:10:18 [StageEngineCoreClient] stage-1 [rep-0] EngineCore running",
+      "13:10:18 [Omni] Initialized with 2 stages for model zai-org/GLM-TTS",
+      "13:10:24 GLM-TTS processor prompt: prompt_text_tokens=22 text_tokens=10 prompt_speech_tokens=137 input_tokens_before_audio=33 expected_prefill_tokens=170",
+      "Processed prompts 1/1",
+      "async_chunk 484800 samples 02432579a4b6326b01a85d8a4d1d3bf0844c70c024abd45446c92ea55d5943b2",
+      "13:11:07 [Omni] Shutting down",
+      "13:11:11 [StagePool] Stage 0 replica 0 shut down",
+      "13:11:15 [StagePool] Stage 1 replica 0 shut down"
+    ]
+  },
+  {
+    "label": "after",
+    "revision": "86e0f1f0250447eff0fc13864d1d54569ed99851",
+    "pytest_exit_code": 0,
+    "events": [
+      "13:13:18 [StageEngineCoreClient] stage-0 [rep-0] EngineCore running",
+      "13:13:55 [StageEngineCoreClient] stage-1 [rep-0] EngineCore running",
+      "13:13:56 [Omni] Initialized with 2 stages for model zai-org/GLM-TTS",
+      "13:14:04 GLM-TTS processor prompt: prompt_text_tokens=22 text_tokens=10 prompt_speech_tokens=137 input_tokens_before_audio=33 expected_prefill_tokens=170",
+      "Processed prompts 1/1",
+      "sync 81120 samples 28be1b48c880c00c0b4b1050d28579243533c2f3439b7c172cfb34e3053886e0",
+      "13:14:32 [Omni] Shutting down",
+      "13:14:36 [StagePool] Stage 0 replica 0 shut down",
+      "13:14:40 [StagePool] Stage 1 replica 0 shut down",
+      "13:14:45 [Omni] Initializing with model zai-org/GLM-TTS",
+      "13:15:23 [StageEngineCoreClient] stage-0 [rep-0] EngineCore running",
+      "13:15:58 [StageEngineCoreClient] stage-1 [rep-0] EngineCore running",
+      "13:15:58 [Omni] Initialized with 2 stages for model zai-org/GLM-TTS",
+      "13:16:05 GLM-TTS processor prompt: prompt_text_tokens=22 text_tokens=10 prompt_speech_tokens=137 input_tokens_before_audio=33 expected_prefill_tokens=170",
+      "Processed prompts 1/1",
+      "async_chunk 81120 samples c46581d4c53778550cc5e17f1a77e2b1513ee20894b632f323b7499bc876c008",
+      "13:16:08 [Omni] Shutting down",
+      "13:16:12 [StagePool] Stage 0 replica 0 shut down",
+      "13:16:16 [StagePool] Stage 1 replica 0 shut down"
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "mode": "sync",
+    "revision": "9ca49bcf22d7b9c77691ce817d5e1f4d26177338",
+    "reference_text": "他当时还跟线下其他的站姐吵架，然后，打架进局子了。",
+    "reference_wav": "jiayan_zh.wav",
+    "reference_sha256": "92f66a5627a062838a9eaa368a68a5eb78562f7b3507c039edb0e72e5b20d334",
+    "reference_duration_s": 5.46915625,
+    "sample_rate": 24000,
+    "samples": 484800,
+    "duration_s": 20.2,
+    "audio_sha256": "af93375d6a6b2cb576d9f168ae4441ac37c7d64d3931c8a2218ad53a7a3b4712",
+    "transcript": "BBBBBB真PSI真不错适合出去上台步C可去上台步",
+    "synthesis_text": "今天天气真不错，适合出去散散步。",
+    "similarity": 0.15975241260567344,
+    "pytest": {
+      "test": "tests.e2e.offline_inference.test_glm_tts_expansion.test_offline_voice_clone_zh[sync]",
+      "time_s": 252.744,
+      "outcome": "failure"
+    },
+    "audio_path": "before/sync.wav",
+    "duration_below_reference": false,
+    "label": "before"
+  },
+  {
+    "mode": "async_chunk",
+    "revision": "9ca49bcf22d7b9c77691ce817d5e1f4d26177338",
+    "reference_text": "他当时还跟线下其他的站姐吵架，然后，打架进局子了。",
+    "reference_wav": "jiayan_zh.wav",
+    "reference_sha256": "92f66a5627a062838a9eaa368a68a5eb78562f7b3507c039edb0e72e5b20d334",
+    "reference_duration_s": 5.46915625,
+    "sample_rate": 24000,
+    "samples": 484800,
+    "duration_s": 20.2,
+    "audio_sha256": "02432579a4b6326b01a85d8a4d1d3bf0844c70c024abd45446c92ea55d5943b2",
+    "transcript": "BIN不变叛P起不真配合C真不错适合曲曲三层步三步C个曲三层步",
+    "synthesis_text": "今天天气真不错，适合出去散散步。",
+    "similarity": 0.09380352942419314,
+    "pytest": {
+      "test": "tests.e2e.offline_inference.test_glm_tts_expansion.test_offline_voice_clone_zh[async_chunk]",
+      "time_s": 131.688,
+      "outcome": "failure"
+    },
+    "audio_path": "before/async_chunk.wav",
+    "duration_below_reference": false,
+    "label": "before"
+  },
+  {
+    "mode": "sync",
+    "revision": "86e0f1f0250447eff0fc13864d1d54569ed99851",
+    "reference_text": "他当时还跟线下其他的站姐吵架，然后，打架进局子了。",
+    "reference_wav": "jiayan_zh.wav",
+    "reference_sha256": "92f66a5627a062838a9eaa368a68a5eb78562f7b3507c039edb0e72e5b20d334",
+    "reference_duration_s": 5.46915625,
+    "sample_rate": 24000,
+    "samples": 81120,
+    "duration_s": 3.38,
+    "audio_sha256": "28be1b48c880c00c0b4b1050d28579243533c2f3439b7c172cfb34e3053886e0",
+    "transcript": "今天天气真不错,适合出去散散步",
+    "synthesis_text": "今天天气真不错，适合出去散散步。",
+    "similarity": 1.0000000000000002,
+    "pytest": {
+      "test": "tests.e2e.offline_inference.test_glm_tts_expansion.test_offline_voice_clone_zh[sync]",
+      "time_s": 150.95,
+      "outcome": "passed"
+    },
+    "audio_path": "after/sync.wav",
+    "duration_below_reference": true,
+    "label": "after"
+  },
+  {
+    "mode": "async_chunk",
+    "revision": "86e0f1f0250447eff0fc13864d1d54569ed99851",
+    "reference_text": "他当时还跟线下其他的站姐吵架，然后，打架进局子了。",
+    "reference_wav": "jiayan_zh.wav",
+    "reference_sha256": "92f66a5627a062838a9eaa368a68a5eb78562f7b3507c039edb0e72e5b20d334",
+    "reference_duration_s": 5.46915625,
+    "sample_rate": 24000,
+    "samples": 81120,
+    "duration_s": 3.38,
+    "audio_sha256": "c46581d4c53778550cc5e17f1a77e2b1513ee20894b632f323b7499bc876c008",
+    "transcript": "今天天气真不错,适合出去散散步",
+    "synthesis_text": "今天天气真不错，适合出去散散步。",
+    "similarity": 1.0000000000000002,
+    "pytest": {
+      "test": "tests.e2e.offline_inference.test_glm_tts_expansion.test_offline_voice_clone_zh[async_chunk]",
+      "time_s": 99.272,
+      "outcome": "passed"
+    },
+    "audio_path": "after/async_chunk.wav",
+    "duration_below_reference": true,
+    "label": "after"
+  }
+]

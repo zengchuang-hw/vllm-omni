@@ -1,0 +1,1762 @@
+[
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_ras_fallback_matches_official_random_resample",
+    "time_s": 0.021,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_nucleus_normalizes_before_top_k",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_mrv2_allowed_vocabulary_is_audio_plus_eoa",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_mrv2_ras_excludes_prompt_history",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_mrv2_ras_falls_back_for_logprobs_and_explicit_penalties",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_mrv2_cutoffs_are_batch_composition_independent",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_mrv2_ras_uses_generated_history_and_official_nucleus_order",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_registers_mrv2_ras_sampler",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_text_frontend_applies_official_symbol_replacements",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_call_hf_processor_builds_prompt_text_text_boa",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_prompt_updates_append_single_audio_suffix",
+    "time_s": 0.001,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_dummy_inputs_forbid_dummy_wav",
+    "time_s": 0.001,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_processing_info_declares_audio_token_budget",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_text_only_processor_skips_voice_clone",
+    "time_s": 0.006,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_embed_replaces_multimodal_positions_per_request",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_embed_multimodal_keeps_all_batched_requests",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_embed_multimodal_returns_one_item_for_single_request",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_embed_multimodal_treats_scalar_tensor_list_as_one_item",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_treats_one_token_text_tail_as_prefill",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_initializes_generation_bounds_before_sampling",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_make_omni_output_emits_prompt_speech_len_once",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_copies_mm_voice_clone_conditioning",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_reports_audio_without_conditioning",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_reports_length_only_audio_feature",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_reports_partial_conditioning",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_keeps_conditioning_on_later_prefill_spans",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_preprocess_ignores_text_only_mm_features",
+    "time_s": 0.001,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_conditioning_rows_split_per_request_payload_once",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.test_glm_tts_prompt_len.test_glm_tts_postprocess_caches_prompt_speech_token_len",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_glm_tts_mixed_prefill_decode_keeps_each_reference[False-0-2]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_glm_tts_mixed_prefill_decode_keeps_each_reference[False-1-2]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_glm_tts_mixed_prefill_decode_keeps_each_reference[False-1-3]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_glm_tts_mixed_prefill_decode_keeps_each_reference[True-0-2]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_glm_tts_mixed_prefill_decode_keeps_each_reference[True-1-2]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_glm_tts_mixed_prefill_decode_keeps_each_reference[True-1-3]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_ar_to_dit_filters_invalid_tokens_and_preserves_conditioning",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_dit_explicit_empty_speech_tokens_override_scheduler_placeholder",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_ar_to_dit_async_chunk_restores_serialized_conditioning_payload",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_split_request_ids_uses_seq_token_counts",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_ar_to_dit_async_chunk_emits_cumulative_prefixes",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_ar_to_dit_async_chunk_keeps_progressive_block_pattern_fixed",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_ar_to_dit_async_chunk_terminal_boundary_is_metadata_only",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.stage_input_processors.test_glm_tts_async_chunk.test_ar_to_dit_async_chunk_finished_flushes_partial_unsent_tail",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_prepare_attn_forwards_release_model_specific_metadata",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_preprocess_forwards_request_seed_to_model",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_add_request_declared_validity_only_for_warmup[_warmup_0_-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_add_request_declared_validity_only_for_warmup[_v2_mixed_warmup_decode_-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_add_request_declared_validity_only_for_warmup[_v2_mixed_warmup_prefill_-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_add_request_declared_validity_only_for_warmup[r1-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_warmup_skips_model_preprocess_and_postprocess[_warmup_0_]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_warmup_skips_model_preprocess_and_postprocess[_v2_mixed_warmup_decode_]",
+    "time_s": 0.006,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_warmup_skips_model_preprocess_and_postprocess[_v2_mixed_warmup_prefill_]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_remove_request_state_isolation[index]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_remove_request_state_isolation[req_id]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_remove_request_state_isolation[unknown]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_output_spans_follow_reordered_mixed_batch",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_postprocess_marks_warmup_ineligible_when_model_requires_eligibility[_warmup_0_]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_postprocess_marks_warmup_ineligible_when_model_requires_eligibility[_v2_mixed_warmup_decode_]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_postprocess_eligibility_keeps_finishing_prefill_and_skips_chunked_prefill",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_postprocess_eligibility_keeps_official_decode_rows",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_sample_keep_mask_agrees_with_eligibility_when_counts_diverge",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_postprocess_mixed_warmup_and_real_request_eligibility",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_structured_postprocess_rejects_multiple_logits_rows_per_request",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_postprocess_eligibility_fails_loudly_when_keep_mask_arrays_are_short",
+    "time_s": 0.011,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_decode_cohort_uses_batch_hook[preprocess_decode_batch_mrv2]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_decode_cohort_uses_batch_hook[preprocess_decode_batch]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_decode_cohort_uses_batch_hook[legacy]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_decode_cohort_accepts_three_value_hook_without_mtp",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_decode_cohort_rejects_three_value_hook_with_mtp",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_static_decode_embeddings_refresh_from_input_ids",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_preprocess_model_reuses_encoder_buffer_only_when_declared[True-True-4-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_preprocess_model_reuses_encoder_buffer_only_when_declared[False-True-4-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_preprocess_model_reuses_encoder_buffer_only_when_declared[True-False-4-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_preprocess_model_reuses_encoder_buffer_only_when_declared[True-True-6-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_glm_tts_stage0_reuses_encoder_embeds",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_run_preprocess_carries_each_requests_own_failure_reason",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_preprocess_on_encoder_embeddings_keeps_media_rows",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_moss_local_decode_runs_depth_predictor_and_routes_eos",
+    "time_s": 0.06,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_batched_postprocess_gpu_snapshot_writeback[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_batched_postprocess_gpu_snapshot_writeback[True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_scalar_postprocess_uses_declared_multimodal_output_batch_row",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_seed_independence_resolve_once_and_sampling_kwargs",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_prepares_request_local_uniforms_for_graph_paths[True-False-order0]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_prepares_request_local_uniforms_for_graph_paths[True-False-order1]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_prepares_request_local_uniforms_for_graph_paths[False-True-order0]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_prepares_request_local_uniforms_for_graph_paths[False-True-order1]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_exact_uniforms_match_eager_seeded_streams_across_order_and_padding",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_exact_uniforms_match_eager_mixed_generator_streams",
+    "time_s": 0.018,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_exact_unseeded_uniforms_match_eager_contiguous_step_draws",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_seeded_mtp_uniform_buffer_uses_outer_graph_runner_once",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_request_policies_bypass_cached_graph_and_preserve_rows[None-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_request_policies_bypass_cached_graph_and_preserve_rows[None-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_request_policies_bypass_cached_graph_and_preserve_rows[0.4-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_request_policies_bypass_cached_graph_and_preserve_rows[0.4-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_equal_greedy_policies_remain_batched_without_random_draws",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_forward_uses_dispatched_graph_descriptor",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_steady_unseeded_mtp_replays_the_resolved_graph_entry",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_rope_shim_propagates_type_error",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_resume_builds_grid_from_original_prompt",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_rope_shim_constructs_sequential_mrope_state",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_uses_request_target_size[t2i]",
+    "time_s": 0.022,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_uses_request_target_size[i2i]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_applies_transferred_position_delta[shift-clamps]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_applies_transferred_position_delta[shift-clamps-truncated]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_applies_transferred_position_delta[zero-override]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_precomputed_rope_applies_transferred_position_delta[local-media-keeps-model-delta]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_requires_model_declared_output_key[None]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mtp_requires_model_declared_output_key[output_key1]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_eager_mtp_publishes_frames_in_the_step_that_sampled_cb0",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_eager_mtp_ignores_rows_recorded_for_another_batch",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_eager_mtp_requires_retained_frame_outputs",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_eager_decode_input_is_previous_frame_plus_text_step",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_eager_decode_without_a_frame_fails_loudly",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_run_preprocess_records_rows_that_keep_a_sample[True]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_run_preprocess_records_rows_that_keep_a_sample[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_prefill_rows_written_for_the_batch_skip_per_request_preprocess",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_first_audio_requirement_survives_eos_only_if_audio_was_queued[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_first_audio_requirement_survives_eos_only_if_audio_was_queued[True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_first_audio_marker_requires_accepted_delivery[accepted0-False]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_first_audio_marker_requires_accepted_delivery[accepted1-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_first_audio_marker_requires_accepted_delivery[accepted2-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_first_audio_marker_requires_accepted_delivery[accepted3-True]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_publish_sampled_embeddings_for_rows_whose_sample_is_kept",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_publish_sampled_embeddings_is_opt_in",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_split_settled_rows_matches_per_row_check",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_settled_row_split_preserves_mixed_batch_and_pending_replay",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_identity_preprocess_skips_only_decode_rows[False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_identity_preprocess_skips_only_decode_rows[True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_mm_embeddings_exclude_zero_length_graph_padding_rows",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[decode-only]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[single-token-prefill]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[last-prompt-token]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[chunked-prefill]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[decode-before-prefill]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[prefill-before-decode]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[different-prefill-lengths]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[prefill-remainder-and-decode]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_matches_flattened_tokens[resumed-prefill]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_prefill_mask_uses_actual_queries_not_scheduled_upper_bounds",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_decode_bypasses_cosyvoice3_validation",
+    "time_s": 0.114,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_single_token_prefill_rejects_out_of_range_id",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_mixed_batch_validates_only_prefill_tokens",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_mixed_audio_prefill_excludes_decode_from_validation[decode-before-audio]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_mixed_audio_prefill_excludes_decode_from_validation[decode-after-audio]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_v2_models_without_prefill_mask_keep_embedding_contract",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_post_sample_rejects_multi_token_sampling",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_declared_mtp_defaults_to_current_step_without_first_audio[mtp]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_declared_mtp_defaults_to_current_step_without_first_audio[talker_mtp]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_generic_preprocess_does_not_dispatch_deferred_mtp",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_post_sample_skips_empty_mm_without_running_mtp[None]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_post_sample_skips_empty_mm_without_running_mtp[payload1]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_omni_current_step_output_supports_sync_and_async[decode-False]",
+    "time_s": 0.166,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_omni_current_step_output_supports_sync_and_async[decode-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_omni_current_step_output_supports_sync_and_async[mixed-prefill-decode-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_omni_current_step_output_supports_sync_and_async[mixed-prefill-decode-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_tts_current_step_output_uses_current_spans_and_isolates_requests[decode-False]",
+    "time_s": 0.044,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_tts_current_step_output_uses_current_spans_and_isolates_requests[decode-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_tts_current_step_output_uses_current_spans_and_isolates_requests[mixed-prefill-decode-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_qwen3_tts_current_step_output_uses_current_spans_and_isolates_requests[mixed-prefill-decode-True]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_non_npu_eager_mtp_keeps_per_step_generators_with_uniform_buffer[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_model_state.test_non_npu_eager_mtp_keeps_per_step_generators_with_uniform_buffer[True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_bagel_img2img_kv_transfer_preserves_compressed_rope",
+    "time_s": 0.765,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_pending_metadata_only_flushes_after_a_real_successful_forward[dummy]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_pending_metadata_only_flushes_after_a_real_successful_forward[empty]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_pending_metadata_only_flushes_after_a_real_successful_forward[failed]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_pending_metadata_only_flushes_after_a_real_successful_forward[no_hook]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_bagel_unassigned_metadata_does_not_leak_into_next_forward[dummy]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_bagel_unassigned_metadata_does_not_leak_into_next_forward[failed]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_bagel_unassigned_metadata_does_not_leak_into_next_forward[capture]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_dummy_run_respects_context_capacity[32768-1-22800-22800]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_dummy_run_respects_context_capacity[32768-2-22800-32768]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_dummy_run_respects_context_capacity[32768-2-8192-16384]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_dummy_run_respects_context_capacity[16384-2-8192-16384]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_dummy_run_respects_context_capacity[1-1-22800-1]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_applies_per_request_failure_reasons[stage failure-expected0]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_applies_per_request_failure_reasons[reason1-expected1]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_applies_per_request_failure_reasons[reason2-expected2]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_blocking_event_preserves_masks_and_aux_output[1]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_blocking_event_preserves_masks_and_aux_output[2]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_voxcpm2_streaming_output_owns_channels_and_finalizes_once[False-False]",
+    "time_s": 0.068,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_voxcpm2_streaming_output_owns_channels_and_finalizes_once[False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_voxcpm2_streaming_output_owns_channels_and_finalizes_once[True-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_voxcpm2_streaming_output_owns_channels_and_finalizes_once[True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[text-None-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[text-None-True]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[text-False-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[text-False-True]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[text-True-False]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[text-True-True]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[latent-None-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[latent-None-True]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[latent-False-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[latent-False-True]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[latent-True-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_orchestration_and_kv_resolver[latent-True-True]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_grid_sampling_metadata[grid]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_grid_sampling_metadata[grid_draft]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_grid_sampling_metadata[grid_adaptive_trimmed]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_last_pp_rank_grid_sampling_metadata[grid_adaptive_redistributed]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_sample_tokens_drafts_from_target_layers_after_postprocess[3]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_sample_tokens_drafts_from_target_layers_after_postprocess[2]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_preserves_fixed_token_scores_on_host",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_mm_snapshot_owns_output_until_copy_finishes",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_producer_snapshot_is_not_repacked",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_fresh_per_step_outputs_are_not_repacked",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_variable_length_snapshots_reuse_capacity_without_retaining_every_prefill",
+    "time_s": 0.01,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_snapshot_slots_bounded_by_shape_and_packed_grouping_isolation",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_guard_graph_replay_for_pooler_copy[False-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_guard_graph_replay_for_pooler_copy[False-True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_guard_graph_replay_for_pooler_copy[True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_guard_graph_replay_for_pooler_copy[True-True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_chunk_output_publishes_model_declared_client_keys",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_text_stage_output_publishes_only_declared_client_keys[False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_text_stage_output_publishes_only_declared_client_keys[True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_client_multimodal_output_keys_rejects_malformed_declarations[keys0-TypeError]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_client_multimodal_output_keys_rejects_malformed_declarations[keys1-TypeError]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_client_multimodal_output_keys_rejects_malformed_declarations[keys2-TypeError]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_client_multimodal_output_keys_rejects_malformed_declarations[keys3-ValueError]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_build_async_chunk_outputs_slices_padded_axis_and_splits_channels",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_dflash_payload_preserves_prefill_and_committed_decode_rows",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-unpadded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-unpadded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-unpadded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-unpadded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-hidden_padded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-hidden_padded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-hidden_padded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-hidden_padded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-codes_padded-False-False]",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-codes_padded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-codes_padded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-codes_padded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-both_padded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-both_padded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-both_padded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[decode-both_padded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-unpadded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-unpadded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-unpadded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-unpadded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-hidden_padded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-hidden_padded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-hidden_padded-True-False]",
+    "time_s": 0.006,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-hidden_padded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-codes_padded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-codes_padded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-codes_padded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-codes_padded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-both_padded-False-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-both_padded-False-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-both_padded-True-False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_slices_request_payloads_with_graph_padding[mixed_prefill_decode-both_padded-True-True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_gepard_sparse_audio_routes_by_request_id_without_hidden_fallback[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_gepard_sparse_audio_routes_by_request_id_without_hidden_fallback[True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_non_audio_pooler_ignores_invalid_sparse_audio_declaration",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_drops_rejected_draft_rows[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_output_drops_rejected_draft_rows[True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_rejected_rows_trim_latent_and_ledger_together_and_spare_prefill",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_finalized_full_payload_latent_ledger_is_accumulated_once",
+    "time_s": 0.037,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_async_chunk_output_stages_mm_on_copy_stream_before_get_output",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_request_reference_codes_preserve_local_axis[False-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_request_reference_codes_preserve_local_axis[False-True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_request_reference_codes_preserve_local_axis[True-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_request_reference_codes_preserve_local_axis[True-True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_cancel_rejects_inflight_output_and_id_reuse",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_length_end_flushes_first_and_partial_chunks",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_batch_views_retain_pcm_after_output_release[dtype0]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_batch_views_retain_pcm_after_output_release[dtype1]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_batch_views_retain_pcm_after_output_release[dtype2]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_batch_views_retain_pcm_after_output_release[dtype3]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_numpy_direct_first_cancel_and_mixed_fallback",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_prefill_length_end_reaches_output",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_preemption_preserves_position_rng_and_pending_pcm",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_replay_uses_exact_inputs_and_consumes_last_frame_once",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_reference_priming_groups_lengths_without_padding_or_slot_aliasing",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_model_owned_reference_context_respects_configured_boundary[25]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_model_owned_reference_context_respects_configured_boundary[72]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_model_owned_audio_finalizer_runs_after_copy_without_hidden[False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_model_owned_audio_finalizer_runs_after_copy_without_hidden[True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_history_replays_exact_inputs_after_batch_reordering",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_direct_first_requires_only_real_pcm_on_terminal[False]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_direct_first_requires_only_real_pcm_on_terminal[True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_direct_first_drops_one_frame_and_retains_partial_suffix",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_snapshot_skips_discarded_code_partition[pcm_only]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_snapshot_skips_discarded_code_partition[finalizer]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_audio_snapshot_skips_discarded_code_partition[extra]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_request_owned_snapshot_skips_generic_partition[False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_request_owned_snapshot_skips_generic_partition[True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stage0_async_chunk_publishes_thinker_latent_once",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_stream_history_allocates_only_for_scheduled_requests",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[dflash]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[dflash-without-shared-aux]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[ngram_gpu]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[ngram_gpu-native-turn]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[ngram_gpu-native-duplex]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[ngram_gpu-without-async-chunk]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[ngram_gpu-other-model]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[ngram]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[draft_model]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[no-speculation]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[shared-aux-without-speculation]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_omni_ar_model_runner.test_scheduler_speculative_payload_gate[dspark-with-shared-aux]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_model_state_factory_preserves_ming3_stage_dispatch[llm-False]",
+    "time_s": 0.084,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_model_state_factory_preserves_ming3_stage_dispatch[llm-True]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_model_state_factory_preserves_ming3_stage_dispatch[audio_vae-False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_stop_head_and_max_steps_decide_tokens_on_device",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_partial_prefill_and_non_finite_rows_are_not_emitted",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_rows_with_different_sampling_controls_are_grouped",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_seeded_flow_noise_uses_a_fresh_generator_per_request",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_single_stage_rows_drain_one_step_before_stopping",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_final_audio_distinguishes_stop_head_from_decode_limit[False--1-250]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_final_audio_distinguishes_stop_head_from_decode_limit[False--1-800]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_final_audio_distinguishes_stop_head_from_decode_limit[False-0-250]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_final_audio_distinguishes_stop_head_from_decode_limit[False-0-800]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_final_audio_distinguishes_stop_head_from_decode_limit[True-0-250]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_final_audio_distinguishes_stop_head_from_decode_limit[True-0-800]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_decode_limit_follows_request_slots_when_flush_rows_are_reordered",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_single_stage_audio_is_released_in_growing_chunks",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_single_stage_vae_positions_follow_emission_and_flush",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_zero_initial_chunk_uses_regular_size_without_initializing_two_stage_pcm",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_api_controls_reach_mrv2_admission_and_final_flush[0.0-0.0]",
+    "time_s": 7.278,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_api_controls_reach_mrv2_admission_and_final_flush[2.0-1.5]",
+    "time_s": 0.014,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_api_controls_reach_mrv2_admission_and_final_flush[4.0-0.5]",
+    "time_s": 0.01,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.model_executor.models.ming3_tts.test_ming3_model_state.test_async_model_error_discards_only_failed_rows",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_slices_requested_rows_and_preserves_sampled_token_values",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_rejects_missing_logprobs",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_rejects_row_count_mismatch",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_rejects_sampled_token_mismatch",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_rejects_non_finite_sampled_logprob",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_mid_step_stop_trims_logprob_rows_with_token_ids",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_invalid_sampling_finishes_only_the_affected_scheduler_request[logprobs-1]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_invalid_sampling_finishes_only_the_affected_scheduler_request[logits-1]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_invalid_sampling_finishes_only_the_affected_scheduler_request[logits-None]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_invalid_sampling_finishes_only_the_affected_scheduler_request[model-None]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_invalid_sampling_finishes_only_the_affected_scheduler_request[model_and_logits-None]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_fixed_token_scores_reach_engine_output[False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_fixed_token_scores_reach_engine_output[True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_pooling_decode_success_emits_decoded_payload",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.core.sched.test_omni_ar_scheduler_logprobs.test_pooling_decode_failure_finishes_request_with_error",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_rewrite_once_before_publication_preserves_other_request_data[True]",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_rewrite_once_before_publication_preserves_other_request_data[False]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_next_decode_step_does_not_reinsert_prompt_rows",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_cancelled_or_reused_request_id_cannot_publish_old_step[None]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_cancelled_or_reused_request_id_cannot_publish_old_step[new-attempt]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_missing_capture_fails_only_affected_request_before_publication",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_malformed_capture_does_not_stop_healthy_rows[type]",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_malformed_capture_does_not_stop_healthy_rows[layout]",
+    "time_s": 0.005,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_model_error_does_not_try_to_save_missing_captures",
+    "time_s": 0.002,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_snapshot_preserves_positions_after_batch_reuse",
+    "time_s": 0.079,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_no_connector_or_warmup_is_a_noop",
+    "time_s": 0.004,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_missing_attempt_is_rejected",
+    "time_s": 0.003,
+    "outcome": "passed"
+  },
+  {
+    "test": "tests.worker_v2.test_mooncake_capture.test_real_request_assembly_across_chunked_prefill_and_decode",
+    "time_s": 0.003,
+    "outcome": "passed"
+  }
+]

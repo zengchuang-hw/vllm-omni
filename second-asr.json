@@ -1,0 +1,42 @@
+[
+  {
+    "file": "before/sync.wav",
+    "model": "openai/whisper-large-v3",
+    "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+    "backend": "transformers",
+    "audio_sha256": "af93375d6a6b2cb576d9f168ae4441ac37c7d64d3931c8a2218ad53a7a3b4712",
+    "transcript": "真不错适合出去散散步去散散步",
+    "target": "今天天气真不错，适合出去散散步。",
+    "similarity": 0.7216878364870323
+  },
+  {
+    "file": "before/async_chunk.wav",
+    "model": "openai/whisper-large-v3",
+    "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+    "backend": "transformers",
+    "audio_sha256": "02432579a4b6326b01a85d8a4d1d3bf0844c70c024abd45446c92ea55d5943b2",
+    "transcript": "真配合起来真不错适合曲曲散散步散步吸个曲散散步",
+    "target": "今天天气真不错，适合出去散散步。",
+    "similarity": 0.21845685861229086
+  },
+  {
+    "file": "after/sync.wav",
+    "model": "openai/whisper-large-v3",
+    "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+    "backend": "transformers",
+    "audio_sha256": "28be1b48c880c00c0b4b1050d28579243533c2f3439b7c172cfb34e3053886e0",
+    "transcript": "今天天气真不错适合出去散散步",
+    "target": "今天天气真不错，适合出去散散步。",
+    "similarity": 1.0000000000000002
+  },
+  {
+    "file": "after/async_chunk.wav",
+    "model": "openai/whisper-large-v3",
+    "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+    "backend": "transformers",
+    "audio_sha256": "c46581d4c53778550cc5e17f1a77e2b1513ee20894b632f323b7499bc876c008",
+    "transcript": "今天天气真不错适合出去散散步",
+    "target": "今天天气真不错，适合出去散散步。",
+    "similarity": 1.0000000000000002
+  }
+]
